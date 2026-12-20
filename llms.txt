@@ -1,0 +1,19 @@
+# fintech-contract-signing-java-contract-sign-fintech-java-a
+
+> A teacherly Java service that signs fintech contracts after a payment risk decision and returns an expiring document link.
+
+## What this repository proves
+
+User outcome: A runnable architecture decision example for signing and sharing a risk-checked contract.
+Use case: fintech contract signing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: pdf.sign, storage.object.presign, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `src/test/java/ContractSigningServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
